@@ -26,3 +26,9 @@ Here is a list of incompatible mods/plugins:
 **I18n**
 
 We have `zh_cn` and `en_us`.
+
+**Optimizations!**
+
+Optimizations will roll out gradually as this project is stable enough.
+
+_Multithreading will never take into consideration. Never think of it._
