@@ -4,7 +4,7 @@ Here are some faqs.
 
 **Support of Bukkit/Spigot/Paper?**
 
-Arclight have full support to Bukkit and Spigot. Paper not yet.
+Arclight have full support to Bukkit and Spigot plugins. Paper not yet.
 
 **Support of OBC/NMS classes?**
 
