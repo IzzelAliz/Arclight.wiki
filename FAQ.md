@@ -22,3 +22,7 @@ Here is a list of incompatible mods/plugins:
 * ExtendedNether - Update to latest
 * WorldEdit - Update to latest
 * ItemPhysic ([#50](https://github.com/IzzelAliz/Arclight/issues/50))
+
+**I18n**
+
+We have `zh_cn` and `en_us`.
