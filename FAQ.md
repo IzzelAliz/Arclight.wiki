@@ -32,3 +32,7 @@ We have `zh_cn` and `en_us`.
 Optimizations will roll out gradually if this project is stable enough.
 
 _Multithreading will never take into consideration. Never think of it._
+
+**BungeeCord Support?**
+
+Not yet since Forge doesn't support BC. See https://github.com/PaperMC/Waterfall/issues/450 and https://github.com/VelocityPowered/Velocity/issues/248
