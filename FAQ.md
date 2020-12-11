@@ -36,3 +36,9 @@ _Multithreading will never take into consideration. Never think of it._
 **Support of BungeeCord?**
 
 Not yet since Forge doesn't support BC. See https://github.com/PaperMC/Waterfall/issues/450 and https://github.com/VelocityPowered/Velocity/issues/248
+
+**I want to use a custom Forge version**
+
+You need to download the installer at https://files.minecraftforge.net and install server in the server folder. After installing forge you need to rename the new `forge-<mc>-<ver>.jar` to the default one.
+
+Custom forge may bring you extra incompatibility, try with caution.
