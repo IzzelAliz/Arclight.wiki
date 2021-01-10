@@ -22,6 +22,19 @@ Here is a list of incompatible mods/plugins:
 * ExtendedNether - Update to latest
 * WorldEdit - Update to latest
 * ItemPhysic ([#50](https://github.com/IzzelAliz/Arclight/issues/50))
+* Quark EnchantmentTable
+
+    In `arclight.conf` add these following
+    ```hocon
+    compatibility {
+        entity-property-overrides {}
+        material-property-overrides {
+            "minecraft:enchanting_table" {
+                blockStateClass="auto"
+            }
+        }
+    }
+    ```
 
 **I18n**
 
