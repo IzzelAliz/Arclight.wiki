@@ -35,6 +35,9 @@ Here is a list of incompatible mods/plugins:
         }
     }
     ```
+* AuthMe blocks fake players
+
+    Search for `unrestrictions` in AuthMe's config file and add fake player name to `UnrestrictedName`, `[Mekanism]` for example.
 
 **I18n**
 
