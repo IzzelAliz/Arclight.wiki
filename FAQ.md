@@ -61,5 +61,5 @@ Custom forge may bring you extra incompatibility, try with caution.
 
 **Java version?**
 
-* 1.8 ~ 14 Yes
-* 15+ Use [this](https://github.com/ZekerZhayard/NashornCompatLayer) or wait for [this](https://github.com/MinecraftForge/CoreMods/pull/33)
+* 1.8 ~ 15 Yes
+* 16+ Wait for [this](https://github.com/cpw/modlauncher/issues/65)
