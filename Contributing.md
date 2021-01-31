@@ -46,5 +46,5 @@ Steps:
 * Check if `arclight-gradle-plugin` generate proper bukkit.srg mapping
 * Update version fields in `ArclightVersion` class, file hash in `ForgeInstaller`
 * Update upstream patches, both spigot and forge
-* Update resource files, including `async-catcher.json`, `accesstransformer.cfg`, `bukkit.at`, extra_mapping.tsrg`(for generating refmap)
+* Update resource files, including `async-catcher.json`, `accesstransformer.cfg`, `bukkit.at`, `extra_mapping.tsrg`(for generating refmap)
 * Upload new library files to `arclight.mcxk.net`
