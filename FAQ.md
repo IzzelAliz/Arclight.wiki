@@ -47,7 +47,7 @@ We have `zh_cn` and `en_us`.
 
 Optimizations will roll out gradually if this project is stable enough.
 
-_Multithreading will never take into consideration. Never think of it._
+_Multithreading will never take into consideration. Never think of it. If you really want to, please [try this](https://www.youtube.com/watch?v=dQw4w9WgXcQ)._
 
 **Support of BungeeCord?**
 
