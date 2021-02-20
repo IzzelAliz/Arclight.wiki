@@ -12,3 +12,5 @@ dependencies {
   // compile 'io.izzel.arclight:arclight-forge-1.15:1.0.12-SNAPSHOT:spigot'
 }
 ```
+
+Arclight has remapper for reflections and other stuff. If you need to check the final result of class bytes after transformation, you can add `-Darclight.remapper.dump=./classes` to your launch args.
