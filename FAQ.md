@@ -21,7 +21,7 @@ Here is a list of incompatible mods/plugins:
 * Performant
 * ExtendedNether - Update to latest
 * WorldEdit - Update to latest
-* ItemPhysic ([#50](https://github.com/IzzelAliz/Arclight/issues/50))
+* ItemPhysic ([#50](https://github.com/IzzelAliz/Arclight/issues/50)) - Update to latest
 * Quark EnchantmentTable
 
     In `arclight.conf` add these following
