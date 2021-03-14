@@ -16,7 +16,7 @@ Replace `:` to `_`. For example, `tropicraft:bamboo_trapdoor` to `TROPICRAFT_BAM
 
 **My mods/plugins are incompatible!**
 
-Here is a list of incompatible mods/plugins:
+Here is a list of incompatible mods/plugins and how to fix it:
 
 * Performant
 * ExtendedNether - Update to latest
