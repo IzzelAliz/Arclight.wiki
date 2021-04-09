@@ -63,5 +63,4 @@ Custom forge may bring you extra incompatibility, try with caution.
 
 **Java version?**
 
-* 1.8 ~ 15 Yes
-* 16+ Wait for [this](https://github.com/cpw/modlauncher/issues/65)
+* 1.8 ~ 16 Yes
