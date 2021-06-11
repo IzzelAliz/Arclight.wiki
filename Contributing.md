@@ -20,6 +20,8 @@ Clone this project first, and in project folder, run `gradlew remapSpigotJar`. W
 
 To build Arclight, run `gradlew remapSpigotJar idea` first and run `gradlew build`. If you have not built it before, you need to run `gradlew build` again.
 
+Refer to https://gist.github.com/IzzelAliz/ddac7f3f1a82dd19d28e29b1da33aac1 for setting up a mojmap spigot workspace.
+
 **Porject sturcture**:
 
 * `arclight-api` contains codes that is not related to Minecraft
