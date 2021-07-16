@@ -1,3 +1,13 @@
+```hocon
+compatibility {
+    # Create symbol links to mod dimension folder that matches Bukkit format
+    # Enable this could improve plugin compotibility
+    # Changing this on production server will cause changes to mod world names
+    #   and cause data loss on plugins relying world names
+    symlink-world=true
+}
+```
+
 ## FAQ
 
 ### `A required privilege is not held by the client`
