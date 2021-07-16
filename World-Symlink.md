@@ -8,6 +8,8 @@ compatibility {
 }
 ```
 
+This is disabled by default in 1.16 and will be enabled by default in 1.17.
+
 ## FAQ
 
 ### `A required privilege is not held by the client`
