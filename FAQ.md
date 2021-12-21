@@ -63,4 +63,11 @@ Custom forge may bring you extra incompatibility, try with caution.
 
 **Java version?**
 
+For 1.18:
+
+* 17 Yes
+* IBM Semeru(OpenJ9) Yes
+
+For 1.16:
+
 * 1.8 ~ 16 Yes
