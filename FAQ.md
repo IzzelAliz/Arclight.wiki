@@ -57,7 +57,8 @@ Use https://github.com/ArclightPowered/lightfall
 
 **I want to use a custom Forge version**
 
-You need to download the installer at https://files.minecraftforge.net and install server in the server folder. If you are in a headless environment, you can run `java -jar installer.jar --installServer path/to/server`. After installing forge you need to rename the new `forge-<mc>-<ver>.jar` to the default one.
+- **1.16** You need to download the installer at https://files.minecraftforge.net and install server in the server folder. If you are in a headless environment, you can run `java -jar installer.jar --installServer path/to/server`. After installing forge you need to rename the new `forge-<mc>-<ver>.jar` to the default one.
+- **1.18+** After installing forge you need to replace `libraries/net/minecraftforge/forge/<oldVer>/*_args.txt` with `libraries/net/minecraftforge/forge/<newVer>/*_args.txt`.
 
 Custom forge may bring you extra incompatibility, try with caution.
 
