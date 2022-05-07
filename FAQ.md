@@ -72,3 +72,9 @@ For 1.18:
 For 1.16:
 
 * HotSpot 1.8 ~ 16
+
+**Why is my issue closed?**
+
+You must first ensure that you use the template to submit questions. If you do not use the template, it will be turned off.
+
+Second, if you want to submit a recommendation, do so in [Discussions](https://github.com/IzzelAliz/Arclight/discussions), not Issues
