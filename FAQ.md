@@ -75,6 +75,6 @@ For 1.16:
 
 **Why is my issue closed?**
 
-You must first ensure that you use the template to submit questions. If you do not use the template, it will be turned off.
+Use templates for bug reports. If the issue is a feature/enhancement request, open a blank issue with necessary information.
 
-Second, if you want to submit a recommendation, do so in [Discussions](https://github.com/IzzelAliz/Arclight/discussions), not Issues
+For questions/discussions or anything not related to code, go to [Discussions](https://github.com/IzzelAliz/Arclight/discussions).
