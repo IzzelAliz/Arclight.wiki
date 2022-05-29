@@ -71,7 +71,8 @@ For 1.18:
 
 For 1.16:
 
-* HotSpot 1.8 ~ 16
+* HotSpot 1.8 ~ 17
+* IBM Semeru(OpenJ9) 17
 
 **Why is my issue closed?**
 
