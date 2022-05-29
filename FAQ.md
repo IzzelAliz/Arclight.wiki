@@ -66,8 +66,8 @@ Custom forge may bring you extra incompatibility, try with caution.
 
 For 1.18:
 
-* HotSpot 17
-* IBM Semeru(OpenJ9) 17
+* HotSpot 17 ~ 18
+* IBM Semeru(OpenJ9) 17 ~ 18
 
 For 1.16:
 
