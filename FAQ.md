@@ -74,6 +74,12 @@ For 1.16:
 * HotSpot 1.8 ~ 17
 * IBM Semeru(OpenJ9) 17
 
+**Why only Forge working?**
+
+Run JAR you used to install the server to run server, that will launch Arclight correctly.
+
+The generated bat/sh file will launch Forge server, not Arclight.
+
 **Why is my issue closed?**
 
 Use templates for bug reports. If the issue is a feature/enhancement request, open a blank issue with necessary information.
