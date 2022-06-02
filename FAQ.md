@@ -76,9 +76,7 @@ For 1.16:
 
 **Why only Forge working?**
 
-Run JAR you used to install the server to run server, that will launch Arclight correctly.
-
-The generated bat/sh file will launch Forge server, not Arclight.
+Run Arclight jar directly, not from the generated run.bat/.sh.
 
 **Why is my issue closed?**
 
