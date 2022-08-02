@@ -64,7 +64,7 @@ Custom forge may bring you extra incompatibility, try with caution.
 
 **Java version?**
 
-For 1.18:
+For 1.18 / 1.19:
 
 * HotSpot 17 ~ 18
 * IBM Semeru(OpenJ9) 17 ~ 18
