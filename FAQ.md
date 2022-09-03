@@ -20,7 +20,7 @@ Here is a list of incompatible mods/plugins and how to fix it:
 
 * Performant
 * ExtendedNether - Update to latest
-* WorldEdit - Update to latest, install [this](https://github.com/ArclightPowered/patcher) plugin
+* WorldEdit - Update to latest
 * ItemPhysic ([#50](https://github.com/IzzelAliz/Arclight/issues/50)) - Update to latest
 * Quark EnchantmentTable
 
