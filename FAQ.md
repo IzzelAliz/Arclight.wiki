@@ -51,9 +51,13 @@ _Multithreading will never take into consideration. Never think of it. If you re
 
 **Support of BungeeCord?**
 
-~~Not yet since Forge doesn't support BC. See https://github.com/PaperMC/Waterfall/issues/450 and https://github.com/VelocityPowered/Velocity/issues/248~~
-
 Use https://github.com/ArclightPowered/lightfall
+
+**Support of Velocity?**
+
+Use https://github.com/ArclightPowered/lightcity.
+
+Only for Minecraft 1.20.2 and later.
 
 **I want to use a custom Forge version**
 
