@@ -49,15 +49,14 @@ Optimizations will roll out gradually if this project is stable enough.
 
 _Multithreading will never take into consideration. Never think of it. If you really want to, please [try this](https://www.youtube.com/watch?v=Tt7bzxurJ1I)._
 
-**Support of BungeeCord?**
+**Support of BungeeCord and Velocity?**
 
-Use https://github.com/ArclightPowered/lightfall
-
-**Support of Velocity?**
-
-Use https://github.com/ArclightPowered/lightcity.
-
-Only for Minecraft 1.20.2 and later.
+|Status|Arclight Trials (1.20.1) -|Arclight Net (1.20.2)|Arclight Whisper (1.20.4) +|
+|---|---|---|---|
+|Velocity w/o forwarding|❌|✅|✅|
+|Velocity w/ legacy forwarding|❌|✅ w/ [lightcity](https://github.com/ArclightPowered/lightcity)|✅ w/ [lightcity](https://github.com/ArclightPowered/lightcity)|
+|Velocity w/ modern forwarding|❌|❌|✅|
+|[lightfall](https://github.com/ArclightPowered/lightfall)|✅ w/ [lightfall-client](https://github.com/ArclightPowered/lightfall-client/releases)|✅|✅|
 
 **I want to use a custom Forge version**
 
