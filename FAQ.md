@@ -1,3 +1,5 @@
+## Moved to https://wiki.izzel.io/s/arclight-docs/doc/faq-ApcZ25PXVT.
+
 Here are some faqs.
 
 ----
