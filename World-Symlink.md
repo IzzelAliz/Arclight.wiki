@@ -1,3 +1,5 @@
+## Moved to https://wiki.izzel.io/s/arclight-docs/doc/world-symlinks-WrTtvrThOT.
+
 ```hocon
 compatibility {
     # Create symbol links to mod dimension folder that matches Bukkit format
