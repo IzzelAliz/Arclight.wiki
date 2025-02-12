@@ -1,4 +1,4 @@
-## Moved to https://wiki.izzel.io/s/arclight-docs.  
+## Moved to https://wiki.izzel.io/s/arclight-docs/doc/contributing-0m2U2kEyC2.  
 
 Contributions are welcomed, in any form.
 
