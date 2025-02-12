@@ -1,3 +1,5 @@
+## Moved to https://wiki.izzel.io/s/arclight-docs.  
+
 Contributions are welcomed, in any form.
 
 ## For non developers
