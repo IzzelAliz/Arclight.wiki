@@ -1,3 +1,5 @@
+## Moved to https://wiki.izzel.io/s/arclight-docs/doc/developer-api-B8InjVlA3q.
+
 To setup and depend on Arclight API:
 
 ```groovy
